@@ -1,23 +1,36 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version=“1.0” encoding=“UTF-8”?>
+<urlset xmlns=“http://www.sitemaps.org/schemas/sitemap/0.9”>
   <url>
-    <loc>https://addishorizoncitytour.com/</loc>
-    <priority>1.0</priority>
+    <loc>https://addishorizontour.com/</loc>
   </url>
   <url>
-    <loc>https://addishorizoncitytour.com/tours.html</loc>
-    <priority>0.9</priority>
+    <loc>https://addishorizontour.com/tours.html</loc>
   </url>
   <url>
-    <loc>https://addishorizoncitytour.com/gallery.html</loc>
-    <priority>0.8</priority>
+    <loc>https://addishorizontour.com/gallery.html</loc>
   </url>
   <url>
-    <loc>https://addishorizoncitytour.com/about.html</loc>
-    <priority>0.7</priority>
+    <loc>https://addishorizontour.com/about.html</loc>
   </url>
   <url>
-    <loc>https://addishorizoncitytour.com/contact.html</loc>
-    <priority>0.8</priority>
+    <loc>https://addishorizontour.com/contact.html</loc>
+  </url>
+</urlset>
+<?xml version=“1.0” encoding=“UTF-8”?>
+<urlset xmlns=“http://www.sitemaps.org/schemas/sitemap/0.9”>
+  <url>
+    <loc>https://addishorizontour.com/</loc>
+  </url>
+  <url>
+    <loc>https://addishorizontour.com/tours.html</loc>
+  </url>
+  <url>
+    <loc>https://addishorizontour.com/gallery.html</loc>
+  </url>
+  <url>
+    <loc>https://addishorizontour.com/about.html</loc>
+  </url>
+  <url>
+    <loc>https://addishorizontour.com/contact.html</loc>
   </url>
 </urlset>
