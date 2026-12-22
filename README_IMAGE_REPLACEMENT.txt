@@ -1,4 +1,4 @@
-ADDIS HORIZON CITY TOUR — DEPLOYMENT PACKAGE
+ADDIS HORIZON TOUR — DEPLOYMENT PACKAGE
 
 This package preserves the working premium UI, but converts Gallery into its own SEO-friendly page.
 
